@@ -1,4 +1,6 @@
 # Agile-Team-Project
 final year agile team project
 team members-
-   kaklij shubhangi
+   kaklij shubhangi/n
+   team member-
+   bangar akshra
